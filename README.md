@@ -1,2 +1,1 @@
-# Karthik-Narapureddy
-Plant Detection
+# plant disease detection 
